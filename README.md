@@ -11,6 +11,24 @@ Built for the Horizon TechX Full Stack Development Internship.
 - Task assignment, due dates and comments
 - Real-time notifications over WebSockets
 
+## Screenshots
+
+**Dashboard**
+
+![Dashboard](screenshots/dashboard.png)
+
+**Project board**
+
+![Project board](screenshots/board.png)
+
+**Live notification**
+
+![Live notification](screenshots/live-notification.png)
+
+**Task details**
+
+![Task details](screenshots/task.png)
+
 ## Tech stack
 HTML, CSS, JavaScript · Node.js, Express · SQLite (Node's built-in `node:sqlite`) · WebSockets (`ws`)
 
